@@ -13,7 +13,7 @@ contract MyToken is ERC20 {
     ) ERC20(name_, symbol_) {
         _customDecimals = decimals_;
 
-        // 배포자(signer0)에게 100 MTK 민팅
+        
         _mint(msg.sender, 100 * 10 ** decimals_);
     }
 
